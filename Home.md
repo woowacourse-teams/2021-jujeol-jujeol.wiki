@@ -4,7 +4,7 @@
   <img width="1080" alt="jujeol_og_image" src="https://user-images.githubusercontent.com/67677561/127765454-d9abca84-093f-46b9-b31c-e73e3ef4090c.png">
 </p>
 
-안녕하세요. **술자리보다 즐거운 팀을 만들수 있다는 믿음으로** 주절주절입니다.
+안녕하세요. **술자리보다 즐거운 팀을 만들수 있다는 믿음으로** 열심히 개발하고 있는 주절주절입니다.
 
 ### Resources
 - [주절주절 기획 보러가기](https://github.com/woowacourse-teams/2021-jujeol-jujeol/wiki/%EA%B8%B0%ED%9A%8D) <br>
