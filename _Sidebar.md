@@ -2,6 +2,7 @@
 
 ## 프로젝트 기획
 - [필수기능](https://github.com/woowacourse-teams/2021-jujeol-jujeol/wiki/%EA%B8%B0%ED%9A%8D#%ED%95%84%EC%88%98%EA%B8%B0%EB%8A%A5)
+- [유저 시나리오](https://github.com/woowacourse-teams/2021-jujeol-jujeol/wiki/%EA%B8%B0%ED%9A%8D#%EC%9C%A0%EC%A0%80-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 
 ## 개발 스프린트
 - [[1차 스프린트]]
