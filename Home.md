@@ -4,6 +4,8 @@
   <img width="1080" alt="jujeol_og_image" src="https://user-images.githubusercontent.com/67677561/127765454-d9abca84-093f-46b9-b31c-e73e3ef4090c.png">
 </p>
 
+안녕하세요. '여기에 뭔가 슬로건이 들어가야 할 것 같은데요' 주절주절입니다.
+
 
 [주절주절만의 기획 보러가기](https://github.com/woowacourse-teams/2021-jujeol-jujeol/wiki/%EA%B8%B0%ED%9A%8D) <br>
 [주절주절만의 협업 노하우 보러가기](#) <br>
