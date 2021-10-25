@@ -1,7 +1,7 @@
 # [[Home]]
 
 ## 프로젝트 기획
-- [[기획][필수기능]]
+- [필수기능](https://github.com/woowacourse-teams/2021-jujeol-jujeol/wiki/%EA%B8%B0%ED%9A%8D#%ED%95%84%EC%88%98%EA%B8%B0%EB%8A%A5)
 
 ## 개발 스프린트
 - [[1차 스프린트]]
