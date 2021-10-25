@@ -1,8 +1,9 @@
-**술 알고 마시자! 술 추천 및 리뷰 서비스 주절주절입니다.**
+# **술 알고 마시자! 술 추천 및 리뷰 서비스 주절주절입니다.**
 
 <p align="center">
   <img width="640" alt="jujeol_og_image" src="https://user-images.githubusercontent.com/67677561/127765454-d9abca84-093f-46b9-b31c-e73e3ef4090c.png">
 </p>
+
 
 [주절주절만의 기획 보러가기](https://github.com/woowacourse-teams/2021-jujeol-jujeol/wiki/%EA%B8%B0%ED%9A%8D) <br>
 [주절주절만의 협업 노하우 보러가기](#) <br>
