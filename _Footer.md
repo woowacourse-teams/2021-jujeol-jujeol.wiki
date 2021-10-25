@@ -1,1 +1,1 @@
-created by @sunhpark42 @soulG @sihyung92 @qhals321 @devhyun637 @pika96 @soulG
+created by @sunhpark42🍺 @soulG🥃 @sihyung92🍷  @qhals321🍶 @devhyun637🥂 @pika96🍸 @soulG🥃
