@@ -17,7 +17,7 @@
 - [[🏃‍♀️ 7차 스프린트]]
 
 ## 기술 이야기
-- [기술블로그 조잘조잘](https://jujeol-jujeol.github.io/)
+- [기술블로그 조잘조잘](https://jujeol-jujeol.github.io/tag/jojal-jojal/)
 
 ## 팀 문화
 - [[팀문화]]
